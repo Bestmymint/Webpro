@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <%- include("nav") %>
+    <section class="main">
+        <div class="maintext">
+            <h1>พัฒนาระบบสื่อการเรียนการสอน<br>ภาษาคอมพิวเตอร์</h1>
+            
+            <% if (!user) { %>
+                <a href="/register" class="register">เข้าสู่ระบบ</a>
+            <% } else { %>
+                <a href="/learn" class="register" style="background-color: #28a745;">เริ่มเรียนเลย</a>
+            <% } %>
+        </div>
+        <div class="images">
+            <img src="resource/image8.png" alt="" class="img-1">
+            <img src="resource/code.png" alt="" class="img-2">
+        </div>
+    </section>
+</body>
+</html>
